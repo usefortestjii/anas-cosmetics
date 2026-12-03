@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+
+# No sitemap yet: add a sitemap.xml (with real absolute URLs) once the
+# site has a domain, then add a "Sitemap:" line here.

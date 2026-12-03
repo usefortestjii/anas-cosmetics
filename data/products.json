@@ -1,0 +1,16 @@
+[
+  {
+    "id": "lakme-9to5-foundation",
+    "name": "Lakmé 9to5 Weightless Mousse Foundation",
+    "category": "Makeup",
+    "price": "99",
+    "image": "assets/lakme-9to5-foundation.jpg"
+  },
+  {
+    "id": "mars-lipstick",
+    "name": "MARS Lipstick",
+    "category": "Makeup",
+    "price": "250",
+    "image": "assets/mars-lipstick.jpg"
+  }
+]
