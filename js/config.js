@@ -17,7 +17,7 @@ window.SITE_CONFIG = {
   email: "",
 
   address: "Bodla, Agra, Uttar Pradesh",
-  mapsUrl: "https://www.google.com/maps/search/?api=1&query=27.1871390,77.9633034",
+  mapsUrl: "https://www.google.com/maps/search/?api=1&query=27.1870113,77.9632813",
 
   // Given hours: 9 AM to 10 PM. No day-wise split was provided.
   hours: [
