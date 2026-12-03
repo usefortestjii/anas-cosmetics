@@ -25,7 +25,7 @@ A small static website for **Anas Cosmetics, Bodla, Agra**. Plain HTML, CSS and 
 - **Shop:** Anas Cosmetics
 - **Address:** Bodla, Agra, Uttar Pradesh
 - **Coordinates / map:** 27.1870113, 77.9632813 — [Google Maps](https://www.google.com/maps/search/?api=1&query=27.1870113,77.9632813)
-- **WhatsApp / phone:** +91 75796 29567 — `wa.me/917579629567`
+- **WhatsApp / phone:** +91 75796 29567 — `wa.me/917417065776`
 - **Hours:** 9:00 am – 10:00 pm
 - **Products:** Lakmé 9to5 Weightless Mousse Foundation ₹99; MARS Lipstick ₹250
 

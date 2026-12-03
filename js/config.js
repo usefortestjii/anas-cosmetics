@@ -11,7 +11,7 @@ window.SITE_CONFIG = {
   // WhatsApp / phone number given by the shop
   phone: "+91 75796 29567",
   phoneHref: "+917579629567",
-  whatsapp: "917579629567",
+  whatsapp: "917417065776",
 
   // Shop email, used for Google and general enquiries.
   email: "anascosmetics2@gmail.com",
