@@ -13,8 +13,8 @@ window.SITE_CONFIG = {
   phoneHref: "+917579629567",
   whatsapp: "917579629567",
 
-  // No email address was provided, so email links stay hidden.
-  email: "",
+  // Shop email, used for Google and general enquiries.
+  email: "anascosmetics2@gmail.com",
 
   address: "Bodla, Agra, Uttar Pradesh",
   mapsUrl: "https://www.google.com/maps/search/?api=1&query=27.1870113,77.9632813",
